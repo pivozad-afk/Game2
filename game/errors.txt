@@ -1,0 +1,10 @@
+﻿I'm sorry, but errors were detected in your script. Please correct the
+errors listed below, and try again.
+
+
+File "game/minigame_2.rpy", line 36: invalid syntax
+            {"start":, "target": [1, 2, 5, 8]},
+                      ^
+
+Ren'Py Version: Ren'Py 8.1.3.23091805
+Tue Dec 22 15:00:23 2026
